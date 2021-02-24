@@ -10,7 +10,6 @@
 | `arrivedSound` | Arrived sound, from [Sound](https://helpch.at/docs/1.14/org/bukkit/Sound.html) |
 | `uiSound` | UI click sound, from [Sound](https://helpch.at/docs/1.14/org/bukkit/Sound.html) |
 | `currentFare` | Multiplier of taxi's fee per ride (`default=1.0x`), high fare means high price |
-
 | `enableCounting` | Toggle between counting on request ride or teleport immediately |
 | `countingTime` | If `enableCounting` true, how many seconds the player will wait for the ride? |
 | `countingTimeNotification` | List of seconds that the server will notify the player about the remaining time to arrive |
