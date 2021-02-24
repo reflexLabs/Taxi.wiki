@@ -1,9 +1,9 @@
 # Welcome
-* [Home](https://github.com/reflexLabs/Banking/wiki)
-* [Features](https://github.com/reflexLabs/Banking/wiki/Features)
+* [Home](https://github.com/reflexLabs/Taxi/wiki)
+* [Features](https://github.com/reflexLabs/Taxi/wiki/Features)
 
 # Basic
-* [Commands and Permissions](https://github.com/reflexLabs/Banking/wiki/Commands-and-Permissions)
+* [Commands and Permissions](https://github.com/reflexLabs/Taxi/wiki/Commands-and-Permissions)
 
 # Configuration
 * [Config.yml](https://github.com/reflexLabs/Taxi/wiki/Config)
