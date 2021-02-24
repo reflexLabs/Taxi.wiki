@@ -4,6 +4,7 @@
 | ------------- | ------------- | ------------- |
 | `taxi.*` | | **Unlocks all the permissions below - Except `/taxi reload`** |
 | `/Taxi` | `taxi.open` | **Allows to player open taxi gui by command** |
+| `/Taxi [ID]` | `taxi.command` | **Allows to player request rides by commands instead of GUI** |
 | `/Taxi Open [player]` | `taxi.open.other` | **Allows to player open taxi gui to any player** |
 | `/Taxi Create/CreateWarp/CreatePoint [id] [price] [title]` | `taxi.create` | **Allows to player create waypoints** |
 | `/Taxi Set/SetWarp/SetPoint [id]` | `taxi.set` | **Allows the player to set waypoints locations only** |
