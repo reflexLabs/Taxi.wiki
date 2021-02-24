@@ -1,17 +1,30 @@
-## Players Database [Jump down to clean document](https://github.com/reflexLabs/PassiveMode/wiki/Database#clean-database-document)
+## Waypoints Database [Jump down to clean document](https://github.com/reflexLabs/Wiki/wiki/Database#clean-database-document)
 | Value | Description |
 | ------------- | ------------- |
-| `UUID` | **Player's Unique ID** |
-| `name` | **Player's nickname** |
-| `balance` | **Player's passive time balance (seconds)** |
-| `status` | **Player's passive mode status** |
+| `enabled` | **Toggle whether waypoint available for players** |
+| `title` | **Waypoint's title** |
+| `material` | **Waypoint's material, can use regular Material, or head texture with `head-TEXTURE-HERE`** |
+| `materialID` | **Waypoint's material ID if needed** |
+| `price` | **Waypoint's price, 0 to disable any charge** |
+| `lore` | **Waypoint's lore** |
+| `location` | **Like Dah?** |
 
 ## Clean Database Document
 
 ```
-database:
-  69d883bf-5a0d-4609-9b4f-13afaef4456b:
-    name: _ReflexShow_
-    balance: 3600
-    status: false
+casino:
+    enabled: true
+    title: '&6&lCASINO'
+    material: head-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjA0NThkNThjMDMwY2ZhYmQ4YjE5ZTQ5NDRiYmUyODYwZjY2MTdhNzdlYzZjOTQ4ODU5M2UyYTQ3M2RiNjc1OCJ9fX0=
+    materialID: 0
+    price: 250.0
+    lore: []
+    location:
+      ==: org.bukkit.Location
+      world: world
+      x: 594.4514774420408
+      y: 66.0
+      z: -1617.5165791920178
+      pitch: -0.4501883
+      yaw: -89.95874
 ```
