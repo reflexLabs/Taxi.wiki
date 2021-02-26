@@ -16,5 +16,4 @@
 # Misc
 | Permission | Description |
 | ------------- | ------------- |
-| `passivemode.*` | **Unlocks all permissions above (except reload)** |
 | `taxi.waiting.bypass` | **The system will skip the arrive counting before warp for players with this permission** |
