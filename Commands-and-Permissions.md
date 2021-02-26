@@ -12,3 +12,9 @@
 | `/Taxi Fare Set [rate]` | `taxi.fare.set` | **Permission to set the taxi's fare** |
 | `/Taxi Fare Check` | `taxi.fare.check` | **Permission to set the taxi's fare** |
 | `/Taxi Fare Reset` | `taxi.fare.reset` | **Permission to reset the taxi's fare** |
+
+# Misc
+| Permission | Description |
+| ------------- | ------------- |
+| `passivemode.*` | **Unlocks all permissions above (except reload)** |
+| `taxi.waiting.bypass` | **The system will skip the arrive counting before warp for players with this permission** |
