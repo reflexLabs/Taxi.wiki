@@ -3,7 +3,7 @@
 | ------------- | ------------- |
 | `enabled` | **Toggle whether waypoint available for players** |
 | `title` | **Waypoint's title** |
-| `material` | **Waypoint's material, can use regular Material, or head texture with `head-TEXTURE-HERE`** |
+| `material` | **Waypoint's material, can use regular Material, or head texture with `head-TEXTURE_HERE`** (Grab textures from [MC-Heads](https://minecraft-heads.com/), section Other, value box.) |
 | `materialID` | **Waypoint's material ID if needed** |
 | `price` | **Waypoint's price, 0 to disable any charge** |
 | `lore` | **Waypoint's lore** |
