@@ -3,7 +3,7 @@
 | ------------- | ------------- |
 | `enabled` | **Toggle whether waypoint available for players** |
 | `title` | **Waypoint's title** |
-| `material` | **Waypoint's material, can use regular [Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html), or head texture with `head-[TEXTURE_URL_HERE]`** (Find head textures from [MC-Heads](https://minecraft-heads.com/), 1.13+ use section Other > Value, 1.13- use section Other > Minecraft-URL [fully url with `http://`] ) |
+| `material` | **Waypoint's material, can use regular [Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html), or head texture with `head-[TEXTURE_URL_HERE]`** (Find head textures from [MC-Heads](https://minecraft-heads.com/)), Use section Other > Value for versions 1.13 and above, Minecraft-URL [fully url with `http://`] for 1.12.2 and below) |
 | `materialID` | **Waypoint's material ID if needed** |
 | `price` | **Waypoint's price, 0 to disable any charge** |
 | `lore` | **Waypoint's lore** |
