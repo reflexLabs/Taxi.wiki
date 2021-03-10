@@ -38,7 +38,7 @@
 | `backMaterial` | Whatever material would you like to use as a back button |
 | `backMaterialID` | Material ID |
 | `backSlot` | Represent the back button slot on GUI |
-| `backCommand` | Represent the back button slot on GUI |
+| `backCommand` | Represent the back button slot on GUI [console], [player], [message], [close] |
 | `previousTitle` | Represent the previous button title |
 | `previousMaterial` | Whatever material would you like to use as a previous button |
 | `previousMaterialID` | Material ID |
