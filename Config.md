@@ -28,7 +28,7 @@
 | `fillMaterial` | Whatever material would you like to fill with |
 | `fillMaterialID` | Material ID |
 | `borderGUI` | Toggle whether telling the plugin to make a border in GUI |
-| `upsideDown` | Toggle whether telling the plugin to sort the points upsidedown in GUI (the latest entry will be the first if `true`)|
+| `upsideDown` | Toggle whether telling the plugin to sort the points upsidedown in GUI (the latest entry will be the first if `false`)|
 | `innerBorderMaterial` | Whatever material would you like to fill with |
 | `innerBorderMaterialID` | Material ID |
 | `outerMaterial` | Whatever material would you like to fill with |
