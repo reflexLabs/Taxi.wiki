@@ -28,6 +28,7 @@
 | `fillMaterial` | Whatever material would you like to fill with |
 | `fillMaterialID` | Material ID |
 | `borderGUI` | Toggle whether telling the plugin to make a border in GUI |
+| `upsideDown` | Toggle whether telling the plugin to sort the points upsidedown in GUI (the latest entry will be the first if `true`)|
 | `innerBorderMaterial` | Whatever material would you like to fill with |
 | `innerBorderMaterialID` | Material ID |
 | `outerMaterial` | Whatever material would you like to fill with |
@@ -91,6 +92,7 @@ settings:
     fillMaterial: YELLOW_STAINED_GLASS_PANE
     fillMaterialID: 0
     borderGUI: true
+    upsideDown: true
     innerBorderMaterial: WHITE_STAINED_GLASS_PANE
     innerBorderMaterialID: 0
     outerBorderMaterial: GRAY_STAINED_GLASS_PANE
